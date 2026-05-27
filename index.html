@@ -30,8 +30,8 @@
         const resultMessage = document.getElementById('resultMessage');
 
         // ブラウザの記憶領域（localStorage）から、管理者が設定した正解を読み込む
-        // まだ設定されていない場合の初期値は "open123"
-        const correctPasscode = localStorage.getItem('savedPasscode') || "open123";
+        // まだ設定されていない場合の初期値は "2026tmroh"
+        const correctPasscode = localStorage.getItem('savedPasscode') || "2026tmroh";
 
         if (userInput === correctPasscode) {
             resultMessage.textContent = "🎉 解除できました！";
